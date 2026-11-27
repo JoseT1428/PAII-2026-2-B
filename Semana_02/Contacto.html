@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title>Contacto</title>
+    </head>
+    <body>
+       <header id ="Cabecera">
+		<nav>
+			<ul>
+				<li><a href="Inicio.html">Inicio</a></li>
+				<li><a href="historia.html">Historia</a></li>
+				<li><a href="Contacto.html">Contacto</a></li>
+			</ul>
+		</nav>
+		
+	</header>
+
+    <main>
+        <h1>Formulario de Registro</h1>
+        <form action="/procesar_registro.php" method="get">
+            Nombre del Alumno:
+            <input type="text" name="nombre"><br/>
+            Contraseña
+            
+            <input type="password" name="password"><br>
+            modalidad
+            <select name="modalidad" id="">
+                <option value="virtual">Virtual</option>
+                <option value="Presencial">Presencial</option>
+            </select><br>
+            Comentarios
+            <textarea name="comentarios" id=""> Este es un comentario</textarea><br>
+            <button tipe="submit">Enviar  </button><br>
+            <button tipe="reset">Limpiar</button>
+        </form>
+
+    </main>
+    </body>
+</html>
