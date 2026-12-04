@@ -3,27 +3,7 @@
 	<title>WWW3C - La Web</title>
 	<link rel="icon" type="image/png" href="https://academicomax.unc.edu.pe/Imagen/EscudoUNCMedium.png">
 	<meta charset="UTF-8"/>
-	<style>
-		body{
-			background-color: #b1ceeb;
-		}
-
-		#Cabecera{
-			background-color: #6d87d7;
-			
-		}
-
-		.parrafo{
-			font-family: Arial, Helvetica, sans-serif;
-			font-size: 15px;
-		}
-
-		#Recordatorio{
-			border: 3px solid #040609;
-			background-color: rgb(222, 222, 145);
-		}
-
-	</style>
+	<link rel="stylesheet" href="style.css">
 	<script>
 		//alert("Hola UNC");
 	</script>
@@ -33,18 +13,20 @@
 	<header id ="Cabecera">
 		<nav>
 			<ul>
-				<li><a href="Inicio.html">Inicio</a></li>
+				<li><a href="index.html">Inicio</a></li>
 				<li><a href="historia.html">Historia</a></li>
-				<li><a href="Contacto.html">Contacto</a></li>
+				<li><a href="registro.html">Registro</a></li>
 			</ul>
 		</nav>
 		
 	</header>
 
 	<main>
-		<h1 style="Color: red">Qué es HTML?</h1>
+		<h1 class="titulo">Qué es HTML?</h1>
 		<p Class="parrafo"> HTML (HyperText Markup Language o Lenguaje de Marcado de Hipertexto) es el lenguaje estándar que define la estructura y el contenido <br de las páginas web mediante etiquetas. Fue creado por Tim Berners-Lee a inicios de los años 90 y los navegadores lo interpretan para mostrar textos, imágenes, enlaces y otros elementos </p>
 		<img src="assets/Imagenes/1.webp" title="html">
+		<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/250px-HTML5_logo_and_wordmark.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail">
+		
 		<h2>Pasos para crear una página web</h2>
 		<ol>
 			<li>Escribir el codigo html</li>
@@ -59,7 +41,7 @@
 		</ul>
 
 		<h4>Versiones de Html</h4>
-		<table border = 1>
+		<table id="tabla" border = 1>
 			<thead>
 				<tr>
 					<th>Version</th>
@@ -117,7 +99,6 @@
 
 	<footer>
 			<a href="https://www.unc.edu.pe" target="_blank">Visita la Pagina de la UNC Mañana</a>
-
 	</footer>
 	
 </body>

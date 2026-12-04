@@ -1,0 +1,93 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body{
+    background-color: #b1ceeb;
+}
+
+#Cabecera{
+	background-color: #6d87d7;
+			
+}
+
+.parrafo{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+}
+
+#Recordatorio{
+	border: 3px solid #040609;
+	background-color: rgb(222, 222, 145);
+    font-style: italic;
+    border-radius: 10px;
+}
+.titulo{
+    background-color: #d48de8;
+    color:rgb(21, 71, 3)
+}
+
+p{
+    font-size: 16px;
+}
+
+h2,h3,h4{
+    color:brown
+}
+
+#Cabecera nav ul{
+    list-style:none;
+    display: flex;
+    padding-left: 5px;
+
+}
+
+#Cabecera nav ul li a {
+    color:azure;
+    text-decoration: none;
+    letter-spacing: 2px;
+    margin-right: 50px;
+
+}
+#Cabecera nav ul li a:hover{
+    opacity: 0.5;
+}
+
+#Recordatorio:visited{
+    color:rgb(18, 218, 68)
+}
+
+main > h1{
+    font-weight: 800;
+}
+
+p+img{
+    max-width: 1280px;
+}
+
+input[name="nombre"] {
+    color: rgb(242, 9, 9);
+}
+
+h1:hover{
+    color:red;
+}
+
+#Recordatorio p, #Recordatorio h2{
+    font-size: 20px;
+    font-weight: 800;
+    vertical-align: medium;
+    
+}
+
+#tabla{
+    border: 3px solid #040609;
+    border-collapse: collapse;
+    width: 100%;
+}
+#tabla thead{
+    background-color: #d48de8;
+    color:white
+
+    
+}
